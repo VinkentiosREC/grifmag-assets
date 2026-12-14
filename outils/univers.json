@@ -1,0 +1,26 @@
+{
+  "_doc": "Règles utilisées par outils/manifeste.py. 'dossiers' : préfixe de chemin -> univers et jeux. 'fichiers' : nom de base (sans extension) -> univers, prioritaire.",
+  "dossiers": {
+    "fournis/nox-lonewolf/natd/":           {"univers": "nox-lonewolf", "jeux": ["nox-at-the-door"]},
+    "fournis/nox-lonewolf/commissariat/":   {"univers": "nox-lonewolf", "jeux": ["nox-at-the-door"]},
+    "fournis/nox-lonewolf/neuronexus/":     {"univers": "nox-lonewolf", "jeux": ["nox-at-the-door"]},
+    "fournis/nox-lonewolf/test-habillage/": {"univers": "nox-lonewolf", "jeux": ["nox-at-the-door"]},
+    "fournis/nox-lonewolf/persos/":         {"univers": "nox-lonewolf", "jeux": []},
+    "fournis/nox-lonewolf/lone-wolf/":      {"univers": "nox-lonewolf", "jeux": ["lone-wolf"]},
+    "fournis/nox-lonewolf/lone-triad/":     {"univers": "nox-lonewolf", "jeux": ["lone-triad"]},
+    "fournis/nox-lonewolf/neon-gp/":        {"univers": "nox-lonewolf", "jeux": ["neon-gp"]},
+    "fournis/voix/":                        {"univers": "nox-lonewolf", "jeux": []},
+    "fournis/musiques/":                    {"univers": "lone-wolf",    "jeux": []},
+    "3d/glb-charlotte/":                    {"univers": "nox-lonewolf", "jeux": []}
+  },
+  "fichiers": {
+    "midnight-highway": "2526 / lone-wolf",
+    "afternoon-jazz":   "a-preciser",
+    "morning-jazz":     "a-preciser",
+    "git-gud-music":    "a-preciser",
+    "antonio-theme":    "a-preciser",
+    "music-nuit":       "a-preciser",
+    "music-soir":       "a-preciser",
+    "music-title":      "a-preciser"
+  }
+}
